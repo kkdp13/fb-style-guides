@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FB Style Guides</title>
+<meta name="description" content="Facebook Visual Style Guide — VENITA · VIORA · ลานปลาวาฬ (2026-11-28)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FAF8F4; --ink:#26241F; --muted:#6B665C; --line:#E4DED3; --card:#FFFFFF;
+  --ok:#2F6B4F; --bad:#A3412E;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans Thai",-apple-system,"Sukhumvit Set",sans-serif;-webkit-text-size-adjust:100%}
+img{max-width:100%;display:block}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header.top{padding:28px 0 12px}
+header.top h1{font:400 34px/1.1 "Marcellus",serif;margin:0 0 6px;letter-spacing:.02em}
+header.top p{margin:0;color:var(--muted);font-size:14px}
+nav.tabs{position:sticky;top:0;z-index:10;background:rgba(250,248,244,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav.tabs .wrap{display:flex;gap:8px;padding-top:10px;padding-bottom:10px;overflow-x:auto}
+nav.tabs a{flex:1 0 auto;text-align:center;text-decoration:none;font-weight:500;font-size:14px;padding:8px 12px;border-radius:999px;border:1px solid var(--line);color:var(--ink);background:#fff;white-space:nowrap}
+nav.tabs a.v{border-color:#C2A774;color:#725D3B}
+nav.tabs a.o{border-color:#A9D3D5;color:#244C55}
+nav.tabs a.l{border-color:#2E7C82;color:#124351}
+.common{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:16px 0 8px;font-size:14.5px}
+.common b{font-weight:700}
+.common ul{margin:6px 0 0;padding-left:20px}
+
+section.brand{margin:28px 0 0;padding:28px 0 36px;background:var(--b-bg);color:var(--b-ink)}
+section.brand h2{font:400 30px/1.15 var(--b-title);margin:0 0 4px;color:var(--b-head)}
+section.brand .sub{margin:0 0 18px;color:var(--b-muted);font-size:14px}
+section.brand h3{font:700 17px/1.3 "Noto Sans Thai",sans-serif;margin:28px 0 10px;padding-top:14px;border-top:1px solid var(--b-line);color:var(--b-head)}
+section.brand h3 .n{display:inline-block;min-width:26px;height:26px;line-height:26px;text-align:center;border-radius:50%;background:var(--b-accent);color:#fff;font-size:13px;margin-right:8px}
+.headline{background:var(--b-card);border-left:4px solid var(--b-accent);padding:12px 14px;border-radius:8px;font-weight:500;margin:0 0 4px}
+.box{background:var(--b-card);border:1px solid var(--b-line);border-radius:12px;padding:12px 14px;margin:10px 0}
+ul.tight{margin:6px 0;padding-left:20px}
+ul.tight li{margin:3px 0}
+.kv{display:grid;grid-template-columns:96px 1fr;gap:4px 10px;font-size:15px}
+.kv dt{color:var(--b-muted);font-size:13.5px;padding-top:2px}
+.kv dd{margin:0}
+.two{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:620px){.two{grid-template-columns:1fr 1fr}}
+.keep h4,.fix h4{margin:0 0 4px;font-size:14px}
+.keep h4{color:var(--ok)} .fix h4{color:var(--bad)}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+.shots figure{margin:0;background:var(--b-card);border:1px solid var(--b-line);border-radius:10px;overflow:hidden}
+.shots figure.wide{grid-column:1/-1}
+.shots figcaption{font-size:12.5px;line-height:1.45;padding:6px 8px;color:var(--b-muted)}
+.shots figcaption b{color:var(--b-ink)}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;margin-right:4px;color:#fff}
+.tag.k{background:var(--ok)} .tag.f{background:var(--bad)}
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(102px,1fr));gap:8px;margin:8px 0}
+.sw div{border-radius:10px;overflow:hidden;border:1px solid var(--b-line);background:var(--b-card);font-size:12px;line-height:1.3}
+.sw i{display:block;height:44px}
+.sw span{display:block;padding:5px 7px}
+.sw code{font-size:11px;color:var(--b-muted)}
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--b-card);border-radius:10px;overflow:hidden}
+th,td{text-align:left;padding:8px 9px;border-bottom:1px solid var(--b-line);vertical-align:top}
+th{font-size:12.5px;color:var(--b-muted);font-weight:500;background:var(--b-thead)}
+td.pct{white-space:nowrap;font-weight:700;color:var(--b-head)}
+.avoid li::marker{content:"✕  ";color:var(--bad)}
+.check{list-style:none;padding:0;margin:8px 0}
+.check li{position:relative;padding:6px 0 6px 30px;border-bottom:1px dashed var(--b-line)}
+.check li::before{content:"";position:absolute;left:2px;top:9px;width:16px;height:16px;border:2px solid var(--b-accent);border-radius:4px}
+.assume{font-size:13px;color:var(--b-muted);background:var(--b-card);border:1px dashed var(--b-line);border-radius:8px;padding:8px 10px;margin-top:10px}
+.assume b{color:var(--b-ink)}
+.footer-line{font-size:14px;background:var(--b-card);border:1px solid var(--b-accent);border-radius:8px;padding:10px 12px;margin:8px 0}
+footer{padding:24px 0 40px;color:var(--muted);font-size:13px}
+
+/* VENITA */
+#venita{--b-bg:#F8F4EE;--b-card:#FFFDF9;--b-ink:#2E2A25;--b-head:#1B2640;--b-muted:#725D3B;--b-accent:#C2A774;--b-line:#E9E0D3;--b-thead:#F1EBE1;--b-title:"Marcellus",serif}
+/* VIORA */
+#viora{--b-bg:#F5F2EA;--b-card:#FFFFFF;--b-ink:#244C55;--b-head:#244C55;--b-muted:#5B7479;--b-accent:#C89B52;--b-line:#DDECEF;--b-thead:#DDECEF;--b-title:"Marcellus",serif}
+/* LAN PLA WAN */
+#lanplawan{--b-bg:#FFF8EC;--b-card:#FFFFFF;--b-ink:#124351;--b-head:#124351;--b-muted:#2E7C82;--b-accent:#E8553A;--b-line:#D6E6E4;--b-thead:#E7F1F0;--b-title:"Noto Sans Thai",sans-serif}
+#lanplawan h2{font-weight:700}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <h1>FB Style Guides</h1>
+  <p>แนวทางภาพ Facebook 3 เพจ · VENITA · VIORA · ลานปลาวาฬ · v0.1 · 2026-11-28 · อิงจาก audit เพจจริงวันเดียวกัน</p>
+</div></header>
+
+<nav class="tabs"><div class="wrap">
+  <a class="v" href="#venita">VENITA</a>
+  <a class="o" href="#viora">VIORA</a>
+  <a class="l" href="#lanplawan">ลานปลาวาฬ</a>
+</div></nav>
+
+<div class="wrap">
+  <div class="common">
+    <b>FB ≠ IG — กติการ่วมทั้ง 3 เพจ</b>
+    <ul>
+      <li><b>ไม่มี grid</b> — ทุกโพสต์ต้อง “ยืนเดี่ยว” ใน feed ได้: ภาพแรกต้องดึงสายตาเองโดยไม่ต้องพึ่งโพสต์ข้างเคียง</li>
+      <li><b>หน้าเพจ = Cover + Profile pic + Pinned post</b> คือสิ่งแรกที่คนเห็น — ต้องบอกว่าเราคือใคร/ทำอะไร/ทักทางไหน</li>
+      <li>Caption ภาษาไทยเป็นหลัก · ใช้ Album / Reels / Events / Reviews / Messenger ให้ครบ</li>
+      <li>ไม่ยิงรัว (เช่น 6 โพสต์/วัน) — FB จะกดการมองเห็นกันเอง · เว้นอย่างน้อย 3–4 ชม.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ================= VENITA ================= -->
+<section class="brand" id="venita"><div class="wrap">
+  <h2>VENITA JEWELRY</h2>
+  <p class="sub">Luxury Editorial · Fine jewelry · Gaysorn Village</p>
+  <p class="headline">เพจหรูแบบนิตยสารอัญมณี — ภาพ studio สวยแล้ว ต้องยกระดับภาพจริงหน้าร้านให้เท่ากัน และใช้ภาษาไทยให้สม่ำเสมอ</p>
+
+  <h3><span class="n">1</span>บทบาทบน Facebook</h3>
+  <dl class="kv">
+    <dt>บทบาท</dt><dd>หน้าร้านออนไลน์ที่ “น่าเชื่อถือ” — พิสูจน์ของจริง ใบเซอร์ งานช่าง และหน้าร้าน Gaysorn</dd>
+    <dt>คุยกับใคร</dt><dd>ลูกค้าไทยกำลังซื้อสูง ซื้อเพชร/พลอยเป็นของขวัญ-ลงทุน-โอกาสพิเศษ <i>(สมมติฐาน)</i></dd>
+    <dt>เป้าหมาย</dt><dd>ทัก Messenger เพื่อนัดชมของ / ขอราคา → นัดมาหน้าร้าน</dd>
+  </dl>
+
+  <h3><span class="n">2</span>Audit — เก็บ / แก้</h3>
+  <div class="two">
+    <div class="box keep"><h4>✓ เก็บไว้</h4><ul class="tight">
+      <li>ฉากหลัง blush/beige/cream คุมโทนเดียวกันเกือบทุกโพสต์ (#01–#05)</li>
+      <li>Album “1 ใหญ่ + 2 เล็ก” + wordmark กลางบน — ดูเป็นแบรนด์</li>
+      <li>ซีรีส์ความรู้ “Gem Anatomy” (#08) — คอนเทนต์สร้างความเชื่อถือ</li>
+      <li>โพสต์ทุกวัน 19:00 ตั้งแต่ 23 พ.ย. — จังหวะดี</li>
+    </ul></div>
+    <div class="box fix"><h4>✕ ต้องแก้</h4><ul class="tight">
+      <li>ภาพจริงจากมือถือบนกล่องเทา (#02–#05, #04 วิดีโอ) ดู low-end ข้าง render</li>
+      <li>ราคา + สเปกบนทุกภาพ (#09) — ย้ายไป caption / ภาพสุดท้ายภาพเดียว</li>
+      <li>Caption สลับ EN/TH (EN ตั้งแต่ 23 พ.ย.) — FB ควรนำด้วยไทย</li>
+      <li>ไม่มี Pinned post · Cover โดนครอปตัวหนังสือด้านบน</li>
+      <li>Thumbnail วิดีโอ #06 เป็นจอดำ</li>
+    </ul></div>
+  </div>
+  <div class="shots">
+    <figure class="wide"><img src="img/venita-header.jpg" alt="VENITA page header" loading="lazy" width="720" height="471"><figcaption><span class="tag f">แก้</span><b>Cover</b> หน้าร้านจริงดีมาก แต่หัวข้อ “VENITA JEWELRY” ถูกตัดขอบบน · ยังไม่มี pinned post</figcaption></figure>
+    <figure><img src="img/venita-post-01.jpg" alt="post 01 emerald ring album" loading="lazy" width="516" height="500"><figcaption><span class="tag k">เก็บ</span><b>#01</b> มรกต 4 มุม แสงหน้าต่าง ไม่มีตัวหนังสือ</figcaption></figure>
+    <figure><img src="img/venita-post-04.jpg" alt="post 04 phone video on grey box" loading="lazy" width="516" height="500"><figcaption><span class="tag f">แก้</span><b>#04</b> วิดีโอมือถือบนกล่องเทา แสงร้าน — ไม่เข้าชุด</figcaption></figure>
+    <figure class="wide"><img src="img/venita-post-09.jpg" alt="post 09 loose diamond with price text" loading="lazy" width="516" height="500" style="max-width:360px;margin:0 auto"><figcaption><span class="tag f">แก้</span><b>#09</b> ราคา/สเปกซ้ำทุกภาพใน album 7 ภาพ</figcaption></figure>
+  </div>
+
+  <h3><span class="n">3</span>Visual rules</h3>
+  <div class="sw">
+    <div><i style="background:#F8F4EE"></i><span>ivory<br><code>#F8F4EE</code></span></div>
+    <div><i style="background:#F1EBE1"></i><span>cream<br><code>#F1EBE1</code></span></div>
+    <div><i style="background:#E9E0D3"></i><span>linen<br><code>#E9E0D3</code></span></div>
+    <div><i style="background:#C2A774"></i><span>champagne<br><code>#C2A774</code></span></div>
+    <div><i style="background:#725D3B"></i><span>gold-text<br><code>#725D3B</code></span></div>
+    <div><i style="background:#1B2640"></i><span>navy<br><code>#1B2640</code></span></div>
+    <div><i style="background:#2E2A25"></i><span>ink<br><code>#2E2A25</code></span></div>
+  </div>
+  <dl class="kv box">
+    <dt>Type</dt><dd><b style="font-family:Marcellus,serif;font-weight:400">Marcellus</b> หัวข้อ EN · <b>Noto Sans Thai</b> เนื้อหาไทย</dd>
+    <dt>ภาพ</dt><dd>Hero product + macro detail + editorial portrait · negative space เยอะ · แสงนุ่มทิศเดียว (window light) · สีอัญมณีต้องตรงของจริง</dd>
+    <dt>ภาพจริง</dt><dd>ถ่ายของจริงบน linen/cream แทนกล่องเทา · แสงธรรมชาติข้างหน้าต่าง · ใช้เป็น “proof shot” ปิด album</dd>
+    <dt>ตัวหนังสือ</dt><dd>บนภาพได้แค่ wordmark + หัวข้อสั้น ≤ 6 คำ · ราคา/สเปกไว้ caption หรือภาพสุดท้าย 1 ภาพ · การ์ดความรู้เป็นข้อยกเว้น</dd>
+  </dl>
+  <ul class="tight avoid">
+    <li>กราฟิกโปรโมชั่นรก / ป้าย SALE สีจัด</li>
+    <li>แต่งสีอัญมณีจนผิดจากของจริง (ความอิ่มสี, ความใส)</li>
+    <li>ฉากเทา/ดำ/เขียวสด ที่หลุดโทน ivory–champagne</li>
+  </ul>
+
+  <h3><span class="n">4</span>Post mix &amp; cadence</h3>
+  <table>
+    <tr><th>ประเภท</th><th>สัดส่วน</th><th>ตัวอย่าง</th></tr>
+    <tr><td>Hero piece album (render + proof shot)</td><td class="pct">35%</td><td>แหวนไพลิน: 3 มุม studio + 1 ภาพจริงบน linen</td></tr>
+    <tr><td>Reels สั้น 8–15 วิ</td><td class="pct">25%</td><td>หมุนแหวนใต้แสงหน้าต่างให้เห็นไฟเพชร</td></tr>
+    <tr><td>ความรู้ (Gem Anatomy carousel)</td><td class="pct">20%</td><td>“ทำไมทับทิมพม่าถึงแดง” 5 การ์ด</td></tr>
+    <tr><td>เบื้องหลังงานช่าง / หน้าร้าน</td><td class="pct">15%</td><td>ช่างฝังเพชร, มุมร้าน Gaysorn</td></tr>
+    <tr><td>Proof / รีวิวลูกค้า (ได้รับอนุญาต)</td><td class="pct">5%</td><td>ใบเซอร์ GIA/HRD/GRS + ชิ้นงานส่งมอบ</td></tr>
+  </table>
+  <div class="box">📅 <b>4–5 โพสต์/สัปดาห์</b> · เวลาหลัก <b>19:00</b> (ใช้อยู่แล้ว) · สำรอง 12:00 สำหรับคอนเทนต์ความรู้ · ไม่เกิน 1 โพสต์/วัน</div>
+
+  <h3><span class="n">5</span>Cover · Profile · Pinned</h3>
+  <ul class="tight">
+    <li><b>Cover:</b> ใช้ภาพหน้าร้านเดิม แต่เว้นขอบบน-ล่างให้พ้นการครอป (วางสาระสำคัญกลางภาพ) · ไม่ต้องใส่ตัวหนังสือบน cover — ชื่อเพจอยู่ใต้แล้ว</li>
+    <li><b>Profile:</b> crest “V” บน navy — เก็บไว้ อ่านออกในวงกลมเล็ก</li>
+    <li><b>Pinned:</b> สร้างโพสต์แนะนำ 1 album: หน้าร้าน + 2 hero piece + ใบเซอร์ · caption บอกจุดยืน (เพชร-พลอยแท้, ทอง 18K, มีใบเซอร์, Gaysorn ชั้น 3) + “ทักแชทนัดชมของ”</li>
+  </ul>
+
+  <h3><span class="n">6</span>Caption rules</h3>
+  <ul class="tight">
+    <li>บรรทัดแรกภาษาไทย สั้น มีภาพในหัว (EN hook ใส่ต่อท้ายได้ ไม่เกิน 1 บรรทัด)</li>
+    <li>ยาว 3–6 บรรทัด: ชื่อชิ้น · สเปกจริง (กะรัต/ใบเซอร์/ทอง 18K) · 1 ประโยคเรื่องราว · CTA</li>
+    <li>CTA: “ทักแชทนัดชมของจริงที่ Gaysorn ชั้น 3” · ราคาเปิดเผยเฉพาะที่ยืนยันแล้ว</li>
+    <li>Hashtag 2–3 ตัว (#VenitaJewelry + ชนิดอัญมณี) · emoji ไม่เกิน 1–2</li>
+  </ul>
+
+  <h3><span class="n">7</span>Pre-post checklist</h3>
+  <ul class="check">
+    <li>ภาพแรกยืนเดี่ยวได้ ดึงสายตาในขนาดมือถือ</li>
+    <li>ฉากหลังอยู่ในโทน ivory / cream / linen / champagne</li>
+    <li>สีและความใสของอัญมณีตรงของจริง</li>
+    <li>ตัวหนังสือบนภาพมีแค่ wordmark/หัวข้อสั้น — ราคาไม่ซ้ำทุกภาพ</li>
+    <li>สเปก กะรัต ใบเซอร์ ราคา ตรวจกับข้อมูลจริงแล้ว</li>
+    <li>Caption นำด้วยไทย มี CTA ทักแชท</li>
+    <li>วิดีโอมี thumbnail ที่ไม่ใช่จอดำ</li>
+  </ul>
+  <p class="assume"><b>สมมติฐาน:</b> กลุ่มเป้าหมายและสัดส่วน post mix เป็นข้อเสนอ ยังไม่มีข้อมูล engagement (ผู้ติดตาม 3 คน) · ทบทวนหลังมีข้อมูล 4–6 สัปดาห์</p>
+</div></section>
+
+<!-- ================= VIORA ================= -->
+<section class="brand" id="viora"><div class="wrap">
+  <h2>VIORA</h2>
+  <p class="sub">Effortless Coastal Luxury · ไข่มุกน้ำจืด + หินธรรมชาติ · ทองเหลืองชุบทอง 18K</p>
+  <p class="headline">เปลี่ยนจาก “หน้าผา+ทะเลซ้ำ” เป็น coastal editorial แบบ moodboard — พื้นหลังเป็นกลาง ให้สีหินเป็นสีเดียวในภาพ</p>
+
+  <h3><span class="n">1</span>บทบาทบน Facebook</h3>
+  <dl class="kv">
+    <dt>บทบาท</dt><dd>ร้านเครื่องประดับแฟชั่นที่ให้อารมณ์ “วันหยุดริมทะเล” ใส่ได้ทุกวัน · หน้าร้านสำหรับคนที่เห็นจาก Shopee/TikTok/งานอีเวนต์</dd>
+    <dt>คุยกับใคร</dt><dd>วัยรุ่นตอนปลาย–คนทำงานรุ่นใหม่ ชอบ quiet luxury ราคาจับต้องได้ <i>(สมมติฐาน)</i></dd>
+    <dt>เป้าหมาย</dt><dd>ทัก Messenger / กดไปร้าน Shopee · แจ้งอีเวนต์ออกบูธ</dd>
+  </dl>
+
+  <h3><span class="n">2</span>Audit — เก็บ / แก้</h3>
+  <div class="two">
+    <div class="box keep"><h4>✓ เก็บไว้</h4><ul class="tight">
+      <li>ภาพสินค้าไม่มีตัวหนังสือเลย (#01–#03, #06–#09)</li>
+      <li>แสง golden hour + linen ขาว/camel (#02, #03, #09)</li>
+      <li>สูตร hook EN สั้น + caption ไทย</li>
+      <li>การ์ดอีเวนต์ cream/teal ใช้ template เดียว (#04, #05)</li>
+    </ul></div>
+    <div class="box fix"><h4>✕ ต้องแก้</h4><ul class="tight">
+      <li>ฉากหน้าผา+ทะเลเทอร์ควอยซ์ + แขนเสื้อลูกไม้ ซ้ำ (#01, #07, #08)</li>
+      <li>ทะเลสีจัดแย่งสีหิน — ผิดหลัก “หินคือสีเดียว”</li>
+      <li>Album 2 ภาพเกือบเหมือนกัน (#07) — เสียช่อง</li>
+      <li>ไม่มี Pinned post · Cover มีตัวหนังสือ 4 บรรทัด</li>
+    </ul></div>
+  </div>
+  <div class="shots">
+    <figure class="wide"><img src="img/viora-header.jpg" alt="VIORA page header" loading="lazy" width="720" height="471"><figcaption><span class="tag f">แก้</span><b>Cover</b> สร้อยหินฟ้า+มุกสวย แต่ตัวหนังสือแน่น · profile ฟ้าอมเทาไม่อยู่ใน palette</figcaption></figure>
+    <figure><img src="img/viora-post-09.jpg" alt="post 09 model by the sea" loading="lazy" width="516" height="500"><figcaption><span class="tag k">เก็บ</span><b>#09</b> นางแบบริมทะเล linen camel แสงเย็น</figcaption></figure>
+    <figure><img src="img/viora-post-07.jpg" alt="post 07 repeated cliff scene" loading="lazy" width="516" height="500"><figcaption><span class="tag f">แก้</span><b>#07</b> 2 ภาพซ้ำ ฉากหน้าผาเดิม ทะเลแย่งสี</figcaption></figure>
+    <figure class="wide"><img src="img/viora-post-05.jpg" alt="post 05 Harrow Fest event card" loading="lazy" width="516" height="500" style="max-width:360px;margin:0 auto"><figcaption><span class="tag k">เก็บ</span><b>#05</b> การ์ดอีเวนต์ — template ดี ใช้เฉพาะโพสต์ข่าว/อีเวนต์</figcaption></figure>
+  </div>
+
+  <h3><span class="n">3</span>Visual rules</h3>
+  <div class="sw">
+    <div><i style="background:#F5F2EA"></i><span>Pearl Ivory<br><code>#F5F2EA</code></span></div>
+    <div><i style="background:#DDECEF"></i><span>Sea Mist<br><code>#DDECEF</code></span></div>
+    <div><i style="background:#D8C5A8"></i><span>Warm Sand<br><code>#D8C5A8</code></span></div>
+    <div><i style="background:#A9D3D5"></i><span>Sea Glass<br><code>#A9D3D5</code></span></div>
+    <div><i style="background:#D8AAA7"></i><span>Shell Blush<br><code>#D8AAA7</code></span></div>
+    <div><i style="background:#C89B52"></i><span>Sunlit Gold<br><code>#C89B52</code></span></div>
+    <div><i style="background:#244C55"></i><span>Deep Sea (text)<br><code>#244C55</code></span></div>
+  </div>
+  <dl class="kv box">
+    <dt>Type</dt><dd><b>Rosehot</b> หัวข้อ EN · <b>Avenir Next Thai Modern</b> เนื้อหา (ใช้ในการ์ดอีเวนต์/ปกเท่านั้น)</dd>
+    <dt>Moodboard</dt><dd>ivory · ทราย · เปลือกหอย · ผิวน้ำใส · แดดจริงเงาคม (hard shadow) · <b>1 hero piece ต่อภาพ</b></dd>
+    <dt>3 ฉากหมุนเวียน</dt><dd>① นางแบบริมทะเล (ทะเลโทนซีด/ไกล) ② สินค้าบนพื้นผิวธรรมชาติ (ทราย, หิน, ลินิน) ③ มือ + เปลือกหอย</dd>
+    <dt>สี</dt><dd>หินมีสีอยู่แล้ว → พื้นหลัง/พร็อพต้องเป็นกลาง · <b>สีหินคือสีเดียวในภาพ</b> · ห้ามทะเลเทอร์ควอยซ์จัด</dd>
+    <dt>ตัวหนังสือ</dt><dd>ภาพสินค้า: <b>ไม่มีเลย</b> · ข้อความไปอยู่ caption · การ์ดอีเวนต์/โปรใช้ template cream-teal ได้</dd>
+  </dl>
+  <ul class="tight avoid">
+    <li>ฉากซ้ำติดกัน (หน้าผาเดิม, แขนเสื้อลูกไม้เดิม)</li>
+    <li>ภาพแบบร้านเครื่องราง/หินมงคล · อ้างพลังหินเป็นข้อเท็จจริง</li>
+    <li>เรียกว่าเงิน / 9K / lab-grown — วัสดุจริงคือทองเหลืองชุบทอง 18K</li>
+    <li>หลายชิ้นในภาพเดียวจนไม่รู้ว่าขายชิ้นไหน</li>
+  </ul>
+
+  <h3><span class="n">4</span>Post mix &amp; cadence</h3>
+  <table>
+    <tr><th>ประเภท</th><th>สัดส่วน</th><th>ตัวอย่าง</th></tr>
+    <tr><td>Reels 8 วิ (นางแบบ/มือ)</td><td class="pct">35%</td><td>มือหยิบเปลือกหอย สวมกำไลมุก แดดเช้า</td></tr>
+    <tr><td>Product on texture (ภาพเดี่ยว)</td><td class="pct">25%</td><td>แหวนหินดิบบนก้อนหินเปียก เงาคม</td></tr>
+    <tr><td>Meet the Stone (carousel)</td><td class="pct">20%</td><td>“อะเมทิสต์” — ที่มา สี การดูแล (ไม่อ้างพลัง)</td></tr>
+    <tr><td>Styling / ใส่คู่กัน</td><td class="pct">10%</td><td>สร้อยมุก + กำไลหิน กับเสื้อลินิน</td></tr>
+    <tr><td>อีเวนต์ / โปร (การ์ด template)</td><td class="pct">10%</td><td>ออกบูธ Harrow Fest · ขอบคุณลูกค้า</td></tr>
+  </table>
+  <div class="box">📅 <b>4–5 โพสต์/สัปดาห์</b> · เวลาหลัก <b>19:30–20:30</b> (จาก audit ส่วนใหญ่ 19:00–21:00) · วันอีเวนต์: เช้า 1 + เย็น 1 ได้ · ไม่เกิน 2/วัน</div>
+
+  <h3><span class="n">5</span>Cover · Profile · Pinned</h3>
+  <ul class="tight">
+    <li><b>Cover:</b> ภาพ coastal แบบ moodboard (สร้อยมุกบนผิว/ทราย แดดจริง) · ตัวหนังสือเหลือแค่ “VIORA” หรือไม่ใส่เลย — tagline ย้ายไป Intro</li>
+    <li><b>Profile:</b> wordmark Deep Sea บนพื้น Pearl Ivory หรือ Sea Mist (แทนฟ้าอมเทาที่ไม่อยู่ใน palette) · ตัด tagline ออก อ่านไม่ออกในวงกลมเล็ก</li>
+    <li><b>Pinned:</b> album 4 ภาพ (3 ฉากหมุนเวียน + ภาพวัสดุ) · caption: ไข่มุกน้ำจืด + หินธรรมชาติ · ชุบทอง 18K · ทุกเม็ดไม่เหมือนกัน · ช่องทางซื้อ / ทักแชท</li>
+  </ul>
+
+  <h3><span class="n">6</span>Caption rules</h3>
+  <ul class="tight">
+    <li>บรรทัดแรก hook EN 3–6 คำ (สูตรเดิม) แล้วต่อไทยทันที</li>
+    <li>ไทย 2–4 บรรทัด: ชื่อหิน/มุก · วัสดุ (ชุบทอง 18K) · อารมณ์ที่ใส่ · CTA</li>
+    <li>หินกับความหมาย: ใช้ “เชื่อกันว่า…” เท่านั้น ห้ามรับรองผล</li>
+    <li>CTA: “ทักแชทดูชิ้นจริง” หรือ ลิงก์ร้าน · Hashtag 2–3 ตัว (#VIORA + ชนิดหิน)</li>
+  </ul>
+
+  <h3><span class="n">7</span>Pre-post checklist</h3>
+  <ul class="check">
+    <li>1 hero piece ชัด · สีหินเป็นสีเด่นสีเดียว</li>
+    <li>พื้นหลังอยู่ใน ivory / sand / shell / ผิวน้ำ — ไม่มีทะเลจัด</li>
+    <li>ฉากต่างจาก 2 โพสต์ก่อนหน้า (หมุน 3 ฉาก)</li>
+    <li>ภาพสินค้าไม่มีตัวหนังสือ</li>
+    <li>สินค้าในภาพตรงชิ้นจริง (จำนวน/ตำแหน่งเม็ด) · ใช้รหัส SKU ใหม่</li>
+    <li>วัสดุถูก: มุกน้ำจืด / หินธรรมชาติ / ชุบทอง 18K</li>
+    <li>ไม่มีคำอ้างพลังหินเป็นข้อเท็จจริง</li>
+  </ul>
+  <p class="assume"><b>สมมติฐาน:</b> กลุ่มเป้าหมาย/สัดส่วนเป็นข้อเสนอ (ผู้ติดตาม 8 คน ยังไม่มีข้อมูลพอ) · สอดคล้องกับ VIORA IG guide v0.1 · ฟอนต์ Rosehot/Avenir ไม่ได้โหลดในหน้านี้ แสดงเป็นชื่อเท่านั้น</p>
+</div></section>
+
+<!-- ================= LAN PLA WAN ================= -->
+<section class="brand" id="lanplawan"><div class="wrap">
+  <h2>ลานปลาวาฬ</h2>
+  <p class="sub">Community plaza · ใจกลางเมืองแม่สาย · มาสคอตวาฬกีฬา kawaii</p>
+  <p class="headline">ให้น้องวาฬนำทุกโพสต์ — ลดการ์ดข่าวตัวหนังสือแน่น คุมโปสเตอร์ร้านเช่าให้เข้าธีม และเลิกยิงรัววันละ 6 โพสต์</p>
+
+  <h3><span class="n">1</span>บทบาทบน Facebook</h3>
+  <dl class="kv">
+    <dt>บทบาท</dt><dd>ศูนย์กลางชุมชนแม่สาย: ร้านค้าในลาน · กิจกรรม · ข่าวท้องถิ่นที่เป็นประโยชน์</dd>
+    <dt>คุยกับใคร</dt><dd>คนแม่สาย/ครอบครัว · คนผ่านทาง · ผู้สนใจเช่าพื้นที่</dd>
+    <dt>เป้าหมาย</dt><dd>คนมาเดินลาน + ร้านเช่าขายได้ + หาผู้เช่าใหม่ · <b>ไม่ใช้ paid promote</b></dd>
+  </dl>
+
+  <h3><span class="n">2</span>Audit — เก็บ / แก้</h3>
+  <div class="two">
+    <div class="box keep"><h4>✓ เก็บไว้</h4><ul class="tight">
+      <li>มาสคอตวาฬ + cover/profile เป็นเอกลักษณ์ชัด อบอุ่น</li>
+      <li>Template “วาฬเล่าข่าว/วาฬชวนเที่ยว” คุมแบรนด์ได้ (6/9 โพสต์)</li>
+      <li>โพสต์มาสคอตเล่นมุก (#09) — คนหยุดดู</li>
+      <li>มี Featured post หาผู้เช่าแล้ว</li>
+    </ul></div>
+    <div class="box fix"><h4>✕ ต้องแก้</h4><ul class="tight">
+      <li>6 โพสต์ใน 23 พ.ย. วันเดียว (13:00–21:00)</li>
+      <li>การ์ดข่าวตัวหนังสือแน่น ตาราง 5 แถว (#01, #04–#07)</li>
+      <li>โปสเตอร์ร้านเช่าสีจัดแดง/น้ำเงิน/ดำ (#02, #08) หลุดธีม</li>
+      <li>ข่าว 5/9 — สัดส่วนข่าวมากกว่าเรื่องในลาน</li>
+    </ul></div>
+  </div>
+  <div class="shots">
+    <figure class="wide"><img src="img/lanplawan-header.jpg" alt="Lan Pla Wan page header" loading="lazy" width="720" height="471"><figcaption><span class="tag k">เก็บ</span><b>Cover + Profile</b> มาสคอตชัด ภูเขา+แดด ไม่มีทะเล · ถูกทิศ</figcaption></figure>
+    <figure><img src="img/lanplawan-post-09.jpg" alt="post 09 whale mascot aerobics" loading="lazy" width="516" height="500"><figcaption><span class="tag k">เก็บ</span><b>#09</b> มาสคอตเล่นมุก + เวลาในป้ายเหลือง</figcaption></figure>
+    <figure><img src="img/lanplawan-post-01.jpg" alt="post 01 dense news card" loading="lazy" width="516" height="500"><figcaption><span class="tag f">แก้</span><b>#01</b> การ์ดข่าว ตาราง + ตัวหนังสือแน่น</figcaption></figure>
+    <figure class="wide"><img src="img/lanplawan-post-08.jpg" alt="post 08 tenant menu flyers" loading="lazy" width="516" height="500" style="max-width:360px;margin:0 auto"><figcaption><span class="tag f">แก้</span><b>#08</b> ภาพแรกมาสคอตดี แต่ภาพร้านพื้นดำ/สีจัดตามมาอีก 7 ภาพ</figcaption></figure>
+  </div>
+
+  <h3><span class="n">3</span>Visual rules</h3>
+  <div class="sw">
+    <div><i style="background:#124351"></i><span>deep teal<br><code>#124351</code></span></div>
+    <div><i style="background:#2E7C82"></i><span>teal<br><code>#2E7C82</code></span></div>
+    <div><i style="background:#E8553A"></i><span>orange-red<br><code>#E8553A</code></span></div>
+  </div>
+  <p style="font-size:13px;margin:0 0 8px">สีมาสคอต: วาฬเขียวอมฟ้า · ท้องครีม · ผ้าคาดหัวเหลือง · ริสต์แบนด์ชมพู (ไม่มี HEX ยืนยัน — อิงจากภาพ)</p>
+  <dl class="kv box">
+    <dt>Type</dt><dd><b>Sukhumvit Set</b> ทุกโพสต์ (mkpost.py)</dd>
+    <dt>Layout</dt><dd>mkpost.py 1080×1080: หัวเรื่อง + บรรทัดรอง 1–2 บรรทัดบน · มาสคอตกลาง · แถบข้อมูลเล็กใต้มาสคอต · footer “ที่ลานปลาวาฬ · ใจกลางเมืองแม่สาย” · โลโก้ขวาบน</dd>
+    <dt>ฉาก</dt><dd>ภูเขา + พระอาทิตย์ส้ม (ภาคเหนือ) · มาสคอตเซรามิกไม่มีขา · <b>ห้ามทะเล/คลื่นเด็ดขาด</b></dd>
+    <dt>ตัวหนังสือ</dt><dd>หัวเรื่อง ≤ 2 บรรทัด + แถบข้อมูล ≤ 3 จุด · ห้ามกล่องข้อมูลใหญ่ข้าง ๆ · การ์ดข่าว: ตัดตารางเหลือ 3 แถว รายละเอียดไป caption</dd>
+    <dt>ร้านเช่า</dt><dd>ภาพแรกต้องเป็น template มาสคอต · ภาพร้านใน album ไม่เกิน 3–4 ภาพ เลือกภาพอาหาร/หน้าร้านจริงก่อนโปสเตอร์</dd>
+  </dl>
+  <ul class="tight avoid">
+    <li>ทะเล คลื่น ฉากชายหาด (วาฬอยู่บนภูเขา)</li>
+    <li>ใช้โลโก้ Brew Whale ร่วมกับลานปลาวาฬ — แยกกันเสมอ</li>
+    <li>โปสเตอร์ร้านเช่าเป็นภาพแรกของโพสต์</li>
+    <li>กด “โปรโมทโพสต์” / จ่ายโฆษณา</li>
+  </ul>
+
+  <h3><span class="n">4</span>Post mix &amp; cadence</h3>
+  <table>
+    <tr><th>ประเภท</th><th>สัดส่วน</th><th>ตัวอย่าง</th></tr>
+    <tr><td>ร้านในลาน (template มาสคอต)</td><td class="pct">40%</td><td>บัวลอยปริญญา: วาฬถือถ้วย + ราคาเริ่ม 30.-</td></tr>
+    <tr><td>กิจกรรม/บรรยากาศในลาน</td><td class="pct">25%</td><td>เต้นแอโรบิกฟรี 18:00 · ภาพจริงคนในลาน</td></tr>
+    <tr><td>วาฬเล่าข่าว / ชวนเที่ยว</td><td class="pct">20%</td><td>ตลาดนัดข้าวเปลือก 28–30 พ.ย. (ฉบับตัด)</td></tr>
+    <tr><td>มาสคอตเล่นมุก / engagement</td><td class="pct">10%</td><td>“ใครมีรองเท้าให้วาฬยืม?”</td></tr>
+    <tr><td>หาผู้เช่า</td><td class="pct">5%</td><td>Pinned + รีโพสต์เดือนละครั้ง</td></tr>
+  </table>
+  <div class="box">📅 <b>1–2 โพสต์/วัน สูงสุด</b> · ช่วง <b>11:00</b> (ร้าน/ข่าว) และ <b>17:00–19:00</b> (กิจกรรม/ชวนมาเย็นนี้) · ห่างกัน ≥ 4 ชม. · ข่าวหลายเรื่องวันเดียว → รวมเป็น album “วาฬสรุปข่าวแม่สาย” 1 โพสต์</div>
+
+  <h3><span class="n">5</span>Cover · Profile · Pinned</h3>
+  <ul class="tight">
+    <li><b>Cover:</b> เก็บภาพเดิม (มาสคอต + ครอบครัว + ร้าน + ภูเขา) · อัปเดตตามฤดู/อีเวนต์ใหญ่ได้ คงฉากภูเขา</li>
+    <li><b>Profile:</b> เก็บ — วงกลมครีม มาสคอต + “LAN PLA WAN • MAE SAI”</li>
+    <li><b>Pinned:</b> เปลี่ยนเป็นโพสต์ “ลานปลาวาฬคืออะไร”: แผนที่ร้าน/รายชื่อร้าน + เวลาเปิด + ที่จอดรถ · ย้ายโพสต์หาผู้เช่าไปเป็น pinned รอง หรือ Featured</li>
+  </ul>
+
+  <h3><span class="n">6</span>Caption rules</h3>
+  <ul class="tight">
+    <li>น้ำเสียงวาฬ: เป็นกันเอง สนุก ลงท้าย “ครับ” · emoji 🐋 ได้</li>
+    <li>ยาว 3–6 บรรทัด: เรื่องอะไร · ที่ร้านไหน/เวลาไหน · ราคา (ถ้ามี) · ชวนมา</li>
+    <li>ข่าว: สรุป 2–3 บรรทัด + อ้างแหล่งที่มาเสมอ</li>
+    <li>Hashtag 2–3 ตัว (#ลานปลาวาฬ #แม่สาย)</li>
+    <li><b>ทุกโพสต์ปิดท้ายด้วย:</b></li>
+  </ul>
+  <div class="footer-line">📍 ลานปลาวาฬ ใจกลางเมืองแม่สาย · ร้านค้ามากมาย · ที่จอดรถสะดวก · ห้องน้ำสะอาด</div>
+
+  <h3><span class="n">7</span>Pre-post checklist</h3>
+  <ul class="check">
+    <li>ภาพแรกเป็นมาสคอต/template ของลาน ไม่ใช่โปสเตอร์ร้าน</li>
+    <li>ไม่มีทะเล/คลื่น · ไม่มีโลโก้ Brew Whale</li>
+    <li>ตัวหนังสือ: หัวเรื่อง ≤ 2 บรรทัด ไม่มีกล่องข้อมูลใหญ่</li>
+    <li>วันนี้โพสต์ไปแล้วไม่ถึง 2 · ห่างโพสต์ก่อน ≥ 4 ชม.</li>
+    <li>ชื่อร้าน ราคา เวลา ตรวจกับร้านแล้ว · ข่าวมีแหล่งที่มา</li>
+    <li>Caption ปิดด้วยบรรทัด 📍 ครบ</li>
+    <li>สวิตช์ “โปรโมทโพสต์” ปิด · ปิดหน้าต่างปุ่ม “โทรเลย”</li>
+  </ul>
+  <p class="assume"><b>สมมติฐาน:</b> เวลาโพสต์และสัดส่วนเป็นข้อเสนอ (ผู้ติดตาม 25 คน engagement 0–1) · HEX ลานปลาวาฬมาจาก post template ไม่ใช่ brand kit ทางการ</p>
+</div></section>
+
+<footer><div class="wrap">FB Style Guides v0.1 · 2026-11-28 · แหล่ง: audit เพจ FB 2026-11-28, IG Art Director Handoff §3/§7/§9, VIORA moodboard (coastal editorial), ลานปลาวาฬ START-PROJECT §2 · เป็นข้อเสนอ ต้องให้ Mr.Foxx อนุมัติก่อนใช้จริง</div></footer>
+</body>
+</html>
